@@ -1,0 +1,1 @@
+function e(e,t=4){let n=e.toFixed(t),r=n.includes(`.`)?n.replace(/\.?0+$/,``):n;return r===`-0`?`0`:r}function t(e){return e.replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`)}export{t as n,e as t};

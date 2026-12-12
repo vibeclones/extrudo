@@ -1,0 +1,1 @@
+import{Vs as e,qs as t}from"./src-Jidv93-b.js";function n(n,r,i,a){return t(r,a)??i?.[n]?.frame??e(r)}export{n as t};
