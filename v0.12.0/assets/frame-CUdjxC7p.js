@@ -1,0 +1,1 @@
+import{Us as e,Ys as t}from"./src-BjE_ZFOG.js";function n(n,r,i,a){return t(r,a)??i?.[n]?.frame??e(r)}export{n as t};
